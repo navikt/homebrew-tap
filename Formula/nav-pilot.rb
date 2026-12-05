@@ -1,26 +1,26 @@
 class NavPilot < Formula
   desc "Nav's institutional AI developer toolkit for GitHub Copilot"
   homepage "https://github.com/navikt/copilot"
-  version "2026.12.05-180228-8bd6bcc"
+  version "2026.12.05-183255-d0c3592"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/navikt/copilot/releases/download/nav-pilot/2026.12.05-180228-8bd6bcc/nav-pilot-darwin-arm64"
-      sha256 "6dc74c34dd0a55dbb478f9ebba21bb1b577fe2994f0dc69dc35b170fe97bf811"
+      url "https://github.com/navikt/copilot/releases/download/nav-pilot/2026.12.05-183255-d0c3592/nav-pilot-darwin-arm64"
+      sha256 "acbd33d0e0fc9a8b4365c914663849a3467aaba78d28f541c8afbd9a6b2a3719"
     else
-      url "https://github.com/navikt/copilot/releases/download/nav-pilot/2026.12.05-180228-8bd6bcc/nav-pilot-darwin-amd64"
-      sha256 "b21f3274ae7713b00c405d6d6a0cfd7d715d884191492664f7ce3bfe2eb1fc09"
+      url "https://github.com/navikt/copilot/releases/download/nav-pilot/2026.12.05-183255-d0c3592/nav-pilot-darwin-amd64"
+      sha256 "ced33569270698aa0daeb543094e3c5831c57ff1eb81cc7f08ae6f31b521afbd"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/navikt/copilot/releases/download/nav-pilot/2026.12.05-180228-8bd6bcc/nav-pilot-linux-arm64"
-      sha256 "7d82b97c8e2ebbe9da5abaabd478b59ac8fa78e94da2c578a3e61cbcc29a443d"
+      url "https://github.com/navikt/copilot/releases/download/nav-pilot/2026.12.05-183255-d0c3592/nav-pilot-linux-arm64"
+      sha256 "05380c7ffd573d098db03e45140c4c5682cbc1b0c2587a222ba432fa6916dc75"
     else
-      url "https://github.com/navikt/copilot/releases/download/nav-pilot/2026.12.05-180228-8bd6bcc/nav-pilot-linux-amd64"
-      sha256 "d577ec52973fa4998632878ea5a09eb85c04f20e2ba65176881b3bc235c09641"
+      url "https://github.com/navikt/copilot/releases/download/nav-pilot/2026.12.05-183255-d0c3592/nav-pilot-linux-amd64"
+      sha256 "dc2e4223ec1f7339934852737e7478c2c9df86ab69769a86c2b4a320cb8094ff"
     end
   end
 
