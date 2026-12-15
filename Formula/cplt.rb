@@ -1,26 +1,26 @@
 class Cplt < Formula
   desc "Kernel-enforced sandbox wrapper for coding agents"
   homepage "https://github.com/navikt/cplt"
-  version "2026.12.15-132433-d0c7060"
+  version "2026.12.15-164842-4f19277"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/navikt/cplt/releases/download/2026.12.15-132433-d0c7060/cplt-aarch64-apple-darwin.tar.gz"
-      sha256 "aeaf2cb170892be326c484a894cf20c471472cefe0f6b54e8b74df4b1aea9769"
+      url "https://github.com/navikt/cplt/releases/download/2026.12.15-164842-4f19277/cplt-aarch64-apple-darwin.tar.gz"
+      sha256 "db2c7c710387f4be01f7bbb224e06f5de36c2ff8c79884dfe5d8d31c2e91413e"
     else
-      url "https://github.com/navikt/cplt/releases/download/2026.12.15-132433-d0c7060/cplt-x86_64-apple-darwin.tar.gz"
-      sha256 "7ed92209876dbe09301d20e6c979d4ff0e411336fffd2e7ecd37baa56c73110d"
+      url "https://github.com/navikt/cplt/releases/download/2026.12.15-164842-4f19277/cplt-x86_64-apple-darwin.tar.gz"
+      sha256 "8f2156dd571b461d484c61ab53235426312807a1506e4c6cb319020914066cc5"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/navikt/cplt/releases/download/2026.12.15-132433-d0c7060/cplt-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "50c907ca98a2c7b5fc5db25a76f13dae102fb81da4cfedceec814d826c5c4e0f"
+      url "https://github.com/navikt/cplt/releases/download/2026.12.15-164842-4f19277/cplt-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "900a4db53851d93f228cf952c905aec826f60e78e357632db13cb13b5061bb22"
     else
-      url "https://github.com/navikt/cplt/releases/download/2026.12.15-132433-d0c7060/cplt-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "496802123818e17fba7700347da37af6d659e952b2dee7c278614c3d6b050f05"
+      url "https://github.com/navikt/cplt/releases/download/2026.12.15-164842-4f19277/cplt-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "d8edfc9cbc9b7655728d2f1c1b95c3df098e3d184cd3c9a99d4d019385f03336"
     end
   end
 
